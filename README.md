@@ -7,6 +7,8 @@ Discord Rich presence for [DaVinci Resolve](https://www.blackmagicdesign.com/pro
 - Supported OS: Windows
 - Runs on all CPU architecture
 
+### Other Projects
+- [RPC Tray App](https://github.com/v4ish/RPC/)
 
 ## Screenshots
 
